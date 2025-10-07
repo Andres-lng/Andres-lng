@@ -1,0 +1,94 @@
+﻿/* Override Bootstrap table styles */
+#MainContent_grdMovies.table {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1) !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+    border: 1px solid #dee2e6 !important;
+}
+
+    #MainContent_grdMovies.table thead th {
+        background-color: #4a90e2 !important;
+        color: white !important;
+        font-weight: 600 !important;
+        padding: 12px !important;
+        text-align: center !important;
+    }
+
+    #MainContent_grdMovies.table tbody tr {
+        transition: background-color 0.2s ease !important;
+    }
+
+    #MainContent_grdMovies.table.table-striped tbody tr:nth-of-type(odd) {
+        background-color: #f8f9fa !important; /* Light gray for alternating rows */
+    }
+
+    #MainContent_grdMovies.table.table-hover tbody tr:hover {
+        background-color: #e9f1ff !important; /* Light blue on hover */
+    }
+
+    #MainContent_grdMovies.table td {
+        padding: 10px !important;
+        vertical-align: middle !important;
+        font-size: 14px !important;
+        color: #333 !important;
+    }
+
+/* Poster image effects */
+#MainContent_grdMovies .poster-image {
+    border-radius: 4px !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+    transition: transform 0.2s ease !important;
+}
+
+    #MainContent_grdMovies .poster-image:hover {
+        transform: scale(1.05) !important;
+    }
+
+/* Synopsis truncation */
+#MainContent_grdMovies .synopsis {
+    line-height: 1.5 !important;
+    max-height: 60px !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 3 !important;
+    -webkit-box-orient: vertical !important;
+}
+
+/* Override Bootstrap pagination styles */
+#MainContent_grdMovies .pagination {
+    margin-top: 20px !important;
+}
+
+    #MainContent_grdMovies .pagination .page-item .page-link {
+        color: #ffffff !important;
+        background-color: #4a90e2 !important;
+        font-weight: 500 !important;
+        padding: 8px 14px !important;
+        border-radius: 20px !important;
+        margin: 0 4px !important;
+        text-decoration: none !important;
+        transition: background-color 0.3s ease, transform 0.1s ease !important;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+        border: none !important;
+    }
+
+        #MainContent_grdMovies .pagination .page-item .page-link:hover {
+            background-color: #357abd !important;
+            transform: translateY(-2px) !important;
+        }
+
+    #MainContent_grdMovies .pagination .page-item.disabled .page-link,
+    #MainContent_grdMovies .pagination .page-item .aspNetDisabled {
+        background-color: #d3d3d3 !important;
+        color: #6c757d !important;
+        pointer-events: none !important;
+        box-shadow: none !important;
+    }
+
+    #MainContent_grdMovies .pagination .page-item.disabled .page-link {
+        background-color: #f1f3f5 !important;
+        color: #333 !important;
+        font-weight: 600 !important;
+        border-radius: 20px !important;
+    }
